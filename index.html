@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaishnavi Kistapuram | Python Developer &amp; AI Freelancer</title>
+<meta name="description" content="Python developer with AI expertise in Hyderabad. Open to freelance work: AI chatbots, web applications, machine learning and APIs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kistapuram.github.io/">
+<meta property="og:title" content="Vaishnavi Kistapuram | Python Developer &amp; AI Freelancer">
+<meta property="og:description" content="Python developer with AI. Open to freelance work: AI chatbots, web applications, machine learning and APIs.">
+<meta property="og:image" content="https://kistapuram.github.io/assets/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.css">
+<style>
+:root{--bg:#0c0d1d;--bg2:#11132a;--panel:rgba(255,255,255,.045);--line:rgba(190,175,255,.16);--text:#f1effc;--muted:#a9a7c6;--a:#b79cff;--b:#7cc4ff;--on:#14102b;--nav:rgba(12,13,29,.78)}
+:root.light{--bg:#fbfaff;--bg2:#f2eefc;--panel:#fff;--line:#e3dcf6;--text:#1c1d3a;--muted:#5d5c7a;--a:#7552d6;--b:#2f6fd0;--on:#fff;--nav:rgba(251,250,255,.82)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font:16px/1.65 "Plus Jakarta Sans","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--a);text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.grad{background:linear-gradient(100deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;inset:0 0 auto 0;z-index:10;background:var(--nav);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);font-weight:700;white-space:nowrap}
+.brand img{width:36px;height:36px;border-radius:50%;border:2px solid var(--a)}
+.menu{display:flex;align-items:center;gap:24px}
+.menu a:not(.btn){color:var(--muted);font-size:14.5px}.menu a:not(.btn):hover{color:var(--text)}
+#theme{background:none;border:1px solid var(--line);color:var(--text);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px;flex:none}
+.btn{display:inline-block;background:linear-gradient(100deg,var(--a),var(--b));color:var(--on);font-weight:700;padding:12px 24px;border-radius:40px;font-size:15px;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:box-shadow .2s}
+.btn:hover{box-shadow:0 10px 28px rgba(150,120,255,.35)}
+header>.wrap{position:relative}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn.sm{padding:7px 16px;font-size:13.5px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+header{position:relative;padding:140px 0 80px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.blob.one{width:460px;height:460px;background:#7a5cf0;top:-120px;left:-140px}
+.blob.two{width:380px;height:380px;background:#2f8fe0;bottom:-160px;right:-80px;animation-delay:-6s}
+@keyframes drift{to{transform:translate(60px,40px) scale(1.12)}}
+.hero{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--panel);padding:7px 16px;border-radius:40px;font-size:14px;margin-bottom:22px}
+.dot{width:9px;height:9px;border-radius:50%;background:#35d07f;box-shadow:0 0 0 0 rgba(53,208,127,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(53,208,127,0)}100%{box-shadow:0 0 0 0 rgba(53,208,127,0)}}
+h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;letter-spacing:-1px;margin-bottom:12px}
+.role{font-size:clamp(19px,2.6vw,26px);font-weight:600;min-height:1.7em;margin-bottom:14px}
+.role:after{content:"|";color:var(--a);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);font-size:17.5px;max-width:560px;margin-bottom:28px}
+.portrait{justify-self:center;position:relative;width:min(370px,80vw);aspect-ratio:1;perspective:900px}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d}
+.frame{position:relative;width:100%;height:100%}
+.frame:before{content:"";position:absolute;inset:-12px;border-radius:50%;background:conic-gradient(var(--a),var(--b),transparent 55%,var(--a));animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.frame img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:7px solid var(--bg);background:#fff;display:block}
+.ci{position:absolute;width:58px;height:58px;z-index:2;animation:bob 4s ease-in-out infinite alternate}
+.ci span{display:grid;place-items:center;width:100%;height:100%;border-radius:18px;background:var(--bg2);border:1px solid var(--line);color:var(--a);box-shadow:0 12px 30px rgba(0,0,0,.28);transition:background .25s,color .25s}
+.ci:hover span,.ci:focus-visible span{background:linear-gradient(135deg,var(--a),var(--b));color:var(--on)}
+.ci svg{width:26px;height:26px;fill:currentColor}
+.ci em{position:absolute;top:100%;left:50%;translate:-50% 6px;font:600 12px/1 inherit;font-style:normal;background:var(--text);color:var(--bg);padding:5px 9px;border-radius:7px;opacity:0;pointer-events:none;transition:opacity .2s;white-space:nowrap}
+.ci:hover em,.ci:focus-visible em{opacity:1}
+.c1{top:12%;left:-7%}.c2{top:12%;right:-7%;animation-delay:-1s}.c3{bottom:12%;right:-7%;animation-delay:-2s}.c4{bottom:12%;left:-7%;animation-delay:-3s}
+@keyframes bob{to{translate:0 -11px}}
+.portrait:hover .ci{animation-play-state:paused}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:64px;position:relative}
+.stats div{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.stats b{font-size:30px;display:block;line-height:1.2}.stats span{color:var(--muted);font-size:13.5px}
+section{padding:78px 0}
+section.alt{background:var(--bg2)}
+.kicker{color:var(--a);font-size:13px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700}
+h2{font-size:clamp(27px,3.8vw,38px);letter-spacing:-.5px;line-height:1.2;margin:6px 0 10px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;transition:translate .25s,border-color .25s,box-shadow .25s}
+.card:hover{translate:0 -5px;border-color:var(--a);box-shadow:0 18px 40px rgba(80,60,180,.18)}
+.card p{color:var(--muted);font-size:14.8px}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none}
+.service{padding:24px}
+.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:22px;background:linear-gradient(135deg,var(--a),var(--b));color:var(--on);margin-bottom:16px}
+.service h3{font-size:17.5px;margin-bottom:8px;line-height:1.35}
+.service ul{list-style:none;margin-top:14px;font-size:14px}
+.service li:before{content:"✓ ";color:var(--a);font-weight:700}
+.steps{margin-top:44px}
+.steps li{padding:22px}.steps b{color:var(--a);font-size:14px}.steps h3{margin:4px 0 6px;font-size:17px}
+.cta{margin-top:38px;border-radius:22px;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(150,120,255,.22),rgba(80,170,255,.16));border:1px solid var(--line)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:40px;padding:8px 18px;cursor:pointer;font:600 14px inherit;font-family:inherit}
+.filters button[aria-pressed=true]{background:linear-gradient(100deg,var(--a),var(--b));color:var(--on);border-color:transparent}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project{overflow:hidden;display:flex;flex-direction:column}
+.project[hidden]{display:none}
+.shot{display:block;overflow:hidden;border-bottom:1px solid var(--line)}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.project:hover .shot img{transform:scale(1.07)}
+.body{padding:20px;display:flex;flex-direction:column;flex:1;gap:12px}
+.body p{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{font-size:12.5px;border:1px solid var(--line);border-radius:30px;padding:3px 11px;background:var(--panel)}
+.note{color:var(--muted);font-size:13.5px;margin-top:18px}
+h3.more{margin:46px 0 18px;font-size:20px}
+.mini{padding:18px;color:var(--text);display:block}.mini i{color:var(--a);font-style:normal}
+.timeline{border-left:2px solid var(--line);padding-left:30px;display:grid;gap:22px}
+.job{padding:26px;position:relative}
+.job:before{content:"";position:absolute;left:-39px;top:32px;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 0 0 5px var(--bg)}
+.job .when{color:var(--a);font-size:13.5px;font-weight:700}
+.job h3{margin:2px 0}.job ul{margin:12px 0 0 19px;color:var(--muted);font-size:15px}
+.now{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.now div{border:1px dashed var(--line);border-radius:14px;padding:16px}.now h4{margin-bottom:4px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill{padding:22px}.skill h3{font-size:16px;margin-bottom:13px}
+.edu{margin-top:26px;padding:22px}
+.edu .chips{margin-top:14px}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+form{padding:26px;display:grid;gap:13px}form.card:hover{translate:none}
+label{font-size:13.5px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:11px;padding:11px 13px;font:15px inherit;font-family:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--a);border-color:transparent}
+.reach{display:grid;gap:12px;margin-top:6px}.reach a{padding:15px 18px;color:var(--text);display:block;word-break:break-word}.reach small{color:var(--muted);display:block}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+h1,h2,h3,.brand,.stats b{font-family:Sora,"Plus Jakarta Sans","Segoe UI",sans-serif}
+:root{--c:#ff9ad5}:root.light{--c:#c73e93}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:20;background:linear-gradient(90deg,var(--a),var(--c),var(--b));transform-origin:left;transform:scaleX(0)}
+.grad{background-image:linear-gradient(100deg,var(--a),var(--c),var(--b),var(--a));background-size:300% 100%;animation:shimmer 8s linear infinite}
+@keyframes shimmer{to{background-position:-300% 0}}
+header:before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1.4px,transparent 1.4px);background-size:28px 28px;-webkit-mask-image:radial-gradient(ellipse at 50% 35%,#000 10%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 35%,#000 10%,transparent 72%);pointer-events:none}
+.blob.three{width:340px;height:340px;background:#d8559f;top:40px;right:22%;opacity:.22;animation-delay:-3s}
+.frame:after{content:"";position:absolute;inset:-34px;border-radius:50%;border:1.5px dashed var(--line);animation:spin 40s linear infinite reverse}
+.frame:before{background:conic-gradient(var(--a),var(--c),var(--b),transparent 70%,var(--a))}
+.frame img{z-index:1}
+.btn{position:relative;overflow:hidden;background-image:linear-gradient(100deg,var(--a),var(--b))}
+.btn:before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .55s}
+.btn:hover:before{left:130%}
+.btn.ghost{background-image:none}
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:linear-gradient(90deg,rgba(150,120,255,.10),rgba(255,140,205,.08),rgba(80,170,255,.10));padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;width:max-content;animation:slide 32s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track span{font:600 17px Sora,sans-serif;white-space:nowrap;padding-right:22px}
+.track span:after{content:"✦";color:var(--a);margin-left:22px;font-size:13px}
+@keyframes slide{to{transform:translateX(-50%)}}
+h2:after{content:"";display:block;width:64px;height:4px;border-radius:4px;margin-top:12px;background:linear-gradient(90deg,var(--a),var(--c),var(--b))}
+.card{position:relative}
+.card:after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(170,135,255,.17),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover:after{opacity:1}
+form.card:after{display:none}
+.stats>div{transition:border-color .25s,box-shadow .25s}
+.stats>div:hover{border-color:var(--a);box-shadow:0 14px 34px rgba(130,100,230,.22)}
+.icon{transition:rotate .3s,scale .3s}.service:hover .icon{rotate:-8deg;scale:1.12}
+.service:nth-child(2) .icon{background:linear-gradient(135deg,var(--c),var(--a))}
+.service:nth-child(3) .icon{background:linear-gradient(135deg,var(--b),#5fe0c0)}
+.service:nth-child(4) .icon{background:linear-gradient(135deg,#ffc078,var(--c))}
+.shot{position:relative}
+.shot:after{content:"Open live demo ↗";position:absolute;inset:0;display:grid;place-items:center;font-weight:700;color:#fff;background:linear-gradient(180deg,rgba(30,20,70,.35),rgba(60,35,130,.78));opacity:0;transition:opacity .3s}
+.shot:hover:after,.shot:focus-visible:after{opacity:1}
+.live{position:absolute;top:12px;left:12px;z-index:1;display:flex;align-items:center;gap:8px;background:rgba(12,13,29,.82);color:#fff;font-size:12px;font-weight:700;padding:4px 11px;border-radius:30px;pointer-events:none}
+.live .dot{width:7px;height:7px}
+.menu a.on:not(.btn){color:var(--text);text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:2px;text-underline-offset:8px}
+#up{position:fixed;right:20px;bottom:20px;z-index:9;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;font-size:20px;color:var(--on);background:linear-gradient(135deg,var(--a),var(--b));box-shadow:0 10px 26px rgba(120,90,220,.4);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+#up.show{opacity:1;visibility:visible}
+@media(max-width:980px){.four{grid-template-columns:1fr 1fr}.three{grid-template-columns:1fr 1fr}.menu a:not(.btn){display:none}}
+@media(max-width:760px){.hero,.contact{grid-template-columns:1fr}.portrait{order:-1;width:min(260px,66vw)}.stats{grid-template-columns:1fr 1fr}.skills,.now{grid-template-columns:1fr}header{padding-top:112px}.frame:after{inset:-26px}.ci{width:48px;height:48px}.ci span{border-radius:15px}.ci svg{width:22px;height:22px}}
+@media(max-width:600px){.four,.three{grid-template-columns:1fr}.brand span{display:none}section{padding:58px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<div id="progress"></div>
+<nav><div class="wrap"><a class="brand" href="#top"><img src="assets/favicon.png" alt=""><span>Vaishnavi Kistapuram</span></a>
+<div class="menu"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a class="btn sm" href="#contact">Hire me</a><button id="theme" type="button" aria-label="Switch light or dark theme">◐</button></div></div></nav>
+
+<header id="top"><div class="blob one"></div><div class="blob two"></div><div class="blob three"></div><div class="wrap">
+<div class="hero">
+<div class="hero-text">
+<div class="badge"><span class="dot"></span>Available for freelance projects</div>
+<h1>Hi, I'm <span class="grad">Vaishnavi</span><br>Kistapuram</h1>
+<div class="role" id="role">Python Developer with AI</div>
+<p class="lead">I turn ideas into working, AI-powered web applications, from the database and API to a live site your users can open today.</p>
+<div class="row"><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#projects">See my work</a><a class="btn ghost" href="assets/Vaishnavi_Kistapuram_Resume.pdf" target="_blank">Resume ↓</a></div>
+</div>
+<div class="portrait"><div class="tilt">
+<div class="frame"><img src="assets/profile.jpg" alt="Illustrated portrait of Vaishnavi Kistapuram" width="900" height="900"></div>
+<a class="ci c1" href="mailto:vaishnavikistapuram16@gmail.com" aria-label="Email"><span><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.6L4.8 7H4v1.2l8 6.2 8-6.2V7h-.8Z"/></svg></span><em>Email</em></a>
+<a class="ci c2" href="assets/Vaishnavi_Kistapuram_Resume.pdf" target="_blank" aria-label="Resume"><span><svg viewBox="0 0 24 24"><path d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm7 1.8V9h5.2ZM8 12v1.8h8V12Zm0 4v1.8h8V16Z"/></svg></span><em>Resume</em></a>
+<a class="ci c3" href="https://www.linkedin.com/in/vaishnavi-kistapuram" target="_blank" rel="noopener" aria-label="LinkedIn"><span><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3Zm6.500 0h3.800v1.600h.100c.500-1 1.800-1.900 3.700-1.900 4 0 4.700 2.600 4.700 6V21h-4v-5.100c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4.600Z"/></svg></span><em>LinkedIn</em></a>
+<a class="ci c4" href="https://github.com/kistapuram" target="_blank" rel="noopener" aria-label="GitHub"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.160 19.490c.500.090.680-.220.680-.480v-1.700c-2.780.600-3.370-1.340-3.370-1.340-.450-1.160-1.110-1.470-1.110-1.470-.910-.620.070-.610.070-.610 1 .070 1.530 1.030 1.530 1.030.900 1.530 2.340 1.090 2.910.830.090-.650.350-1.090.640-1.340-2.220-.250-4.560-1.110-4.560-4.940 0-1.090.390-1.980 1.030-2.680-.100-.250-.450-1.270.100-2.650 0 0 .840-.270 2.750 1.020a9.600 9.600 0 0 1 5 0c1.910-1.290 2.750-1.020 2.750-1.020.550 1.380.200 2.400.100 2.650.640.700 1.030 1.590 1.030 2.680 0 3.840-2.340 4.690-4.570 4.940.360.310.680.920.680 1.850v2.740c0 .270.180.580.690.480A10 10 0 0 0 12 2Z"/></svg></span><em>GitHub</em></a>
+</div></div>
+</div>
+<div class="stats">
+<div><b class="grad" data-count="6">6</b><span>live web apps you can try</span></div>
+<div><b class="grad" data-count="2">2</b><span>products in development at work</span></div>
+<div><b class="grad">1+</b><span>year of professional experience</span></div>
+<div><b class="grad">AI &amp; ML</b><span>B.E. Computer Science, 2025</span></div>
+</div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Python</span><span>Generative AI</span><span>RAG</span><span>Flask</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>Machine Learning</span><span>REST APIs</span><span>Docker</span><span>TypeScript</span><span>Redis</span><span>Python</span><span>Generative AI</span><span>RAG</span><span>Flask</span><span>Django</span><span>React</span><span>PostgreSQL</span><span>Machine Learning</span><span>REST APIs</span><span>Docker</span><span>TypeScript</span><span>Redis</span></div></div>
+
+<section id="services" class="alt"><div class="wrap">
+<div class="kicker">Freelance services</div><h2>What I can build for you</h2>
+<p class="sub">Open to freelance work for businesses, startups and individuals. Remote, or in person around Hyderabad.</p>
+<div class="four"><article class="card service reveal"><div class="icon">✦</div><h3>AI Chatbots & Assistants</h3><p>Assistants that answer from your own documents and show where each answer came from.</p><ul><li>Generative AI integration</li><li>RAG over your content</li><li>Multilingual replies</li></ul></article><article class="card service reveal"><div class="icon">⌘</div><h3>Python Web Applications</h3><p>Complete web apps with sign-in, dashboards and a database, deployed and ready to use.</p><ul><li>Flask or Django</li><li>Admin dashboards</li><li>Cloud deployment</li></ul></article><article class="card service reveal"><div class="icon">◈</div><h3>Machine Learning Solutions</h3><p>Models that classify, score or recommend, wrapped in a screen your team can actually use.</p><ul><li>Text classification</li><li>Recommendations</li><li>Explainable results</li></ul></article><article class="card service reveal"><div class="icon">⇄</div><h3>APIs & Databases</h3><p>Clean, secure REST APIs and well-designed databases behind your website or mobile app.</p><ul><li>REST APIs</li><li>PostgreSQL / MySQL</li><li>Third-party integrations</li></ul></article></div>
+<ol class="four steps"><li class="card reveal"><b>01</b><h3>Discuss</h3><p>You tell me the problem. We agree on scope, timeline and price before any work starts.</p></li><li class="card reveal"><b>02</b><h3>Design</h3><p>I share the screens and the plan, so you can change things while it is still easy.</p></li><li class="card reveal"><b>03</b><h3>Build</h3><p>You see working progress regularly and give feedback along the way.</p></li><li class="card reveal"><b>04</b><h3>Deliver</h3><p>I deploy it, hand over the source code and walk you through how to use it.</p></li></ol>
+<div class="cta reveal"><div><h3>Have an idea or a problem to solve?</h3><p class="note" style="margin-top:2px">Tell me about it and we can talk it through.</p></div><a class="btn" href="mailto:vaishnavikistapuram16@gmail.com?subject=Freelance%20project%20enquiry">Email me about your project</a></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<div class="kicker">Portfolio</div><h2>Projects you can try right now</h2>
+<p class="sub">Every one of these is deployed. Open the demo and use it.</p>
+<div class="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ai" aria-pressed="false">Generative AI</button><button type="button" data-f="ml" aria-pressed="false">Machine Learning</button><button type="button" data-f="web" aria-pressed="false">Web Apps</button><button type="button" data-f="data" aria-pressed="false">Databases</button></div>
+<div class="three"><article class="card project reveal" data-cat="ai data"><a class="shot" href="https://neurosql-9v77.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/neurosql.png" alt="NeuroSQL screenshot" loading="lazy"></a><div class="body"><h3>NeuroSQL</h3><p>Ask a database questions in plain English. It writes the SQL, corrects its own mistakes, explains the query and suggests indexes.</p><div class="chips"><span>Python</span><span>Flask</span><span>Gemini</span><span>PostgreSQL</span></div><div class="row"><a class="btn sm" href="https://neurosql-9v77.onrender.com" target="_blank" rel="noopener">Live demo ↗</a><a class="btn sm ghost" href="https://github.com/kistapuram/neurosql" target="_blank" rel="noopener">Code</a></div></div></article><article class="card project reveal" data-cat="ai"><a class="shot" href="https://medexplain-rag.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/medexplain.png" alt="MedExplain screenshot" loading="lazy"></a><div class="body"><h3>MedExplain</h3><p>Health guidance you can check: answers come from a medical knowledge base with numbered citations, plus rule-based triage.</p><div class="chips"><span>Python</span><span>Flask</span><span>RAG</span><span>Gemini</span></div><div class="row"><a class="btn sm" href="https://medexplain-rag.onrender.com" target="_blank" rel="noopener">Live demo ↗</a><a class="btn sm ghost" href="https://github.com/kistapuram/medexplain-rag" target="_blank" rel="noopener">Code</a></div></div></article><article class="card project reveal" data-cat="ai ml"><a class="shot" href="https://trustshield-ai-4bio.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/trustshield.png" alt="TrustShield AI screenshot" loading="lazy"></a><div class="body"><h3>TrustShield AI</h3><p>Checks suspicious SMS, QR codes and UPI requests, gives a 0-100 risk score and explains why in English, Hindi or Telugu.</p><div class="chips"><span>Python</span><span>scikit-learn</span><span>Gemini</span></div><div class="row"><a class="btn sm" href="https://trustshield-ai-4bio.onrender.com" target="_blank" rel="noopener">Live demo ↗</a><a class="btn sm ghost" href="https://github.com/kistapuram/trustshield-ai" target="_blank" rel="noopener">Code</a></div></div></article><article class="card project reveal" data-cat="ai web"><a class="shot" href="https://prepiq-ayny.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/prepiq.png" alt="PrepIQ screenshot" loading="lazy"></a><div class="body"><h3>PrepIQ</h3><p>Placement preparation in one place: aptitude and coding practice, resume analysis, mock interviews and a readiness score.</p><div class="chips"><span>Python</span><span>Flask</span><span>PostgreSQL</span><span>Gemini</span></div><div class="row"><a class="btn sm" href="https://prepiq-ayny.onrender.com" target="_blank" rel="noopener">Live demo ↗</a><a class="btn sm ghost" href="https://github.com/kistapuram/prepiq" target="_blank" rel="noopener">Code</a></div></div></article><article class="card project reveal" data-cat="ml web"><a class="shot" href="https://job-recommendation-system-dgfl.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/jobmatch.png" alt="JobMatch AI screenshot" loading="lazy"></a><div class="body"><h3>JobMatch AI</h3><p>Job recommendations and career coaching: resume matching, ATS scoring, mock interviews and an application tracker.</p><div class="chips"><span>Python</span><span>Flask</span><span>scikit-learn</span></div><div class="row"><a class="btn sm" href="https://job-recommendation-system-dgfl.onrender.com" target="_blank" rel="noopener">Live demo ↗</a><a class="btn sm ghost" href="https://github.com/kistapuram/jobmatch-ai" target="_blank" rel="noopener">Code</a></div></div></article><article class="card project reveal" data-cat="web data"><a class="shot" href="https://vpay-wallet.onrender.com" target="_blank" rel="noopener"><span class="live"><span class="dot"></span>Live</span><img src="assets/vpay.png" alt="V-Pay screenshot" loading="lazy"></a><div class="body"><h3>V-Pay</h3><p>A digital wallet with UPI-style IDs and instant transfers (simulated money). Database transactions prevent overdrafts.</p><div class="chips"><span>React</span><span>Express</span><span>PostgreSQL</span></div><div class="row"><a class="btn sm" href="https://vpay-wallet.onrender.com" target="_blank" rel="noopener">Live demo ↗</a></div></div></article></div>
+<p class="note">Demos run on free hosting, so the first visit can take up to a minute to load.</p>
+<h3 class="more">Earlier projects</h3>
+<div class="three"><a class="card mini reveal" href="https://github.com/kistapuram/SMART_INTERVIEW_PANEL" target="_blank" rel="noopener"><h4>AI Smart Interview Panel <i>↗</i></h4><p>Mock interviews with voice answers and scored feedback.</p></a><a class="card mini reveal" href="https://github.com/kistapuram/trending-courses-app" target="_blank" rel="noopener"><h4>Trending Courses App <i>↗</i></h4><p>Tech course roadmaps, career roles, charts and favourites.</p></a><a class="card mini reveal" href="https://github.com/kistapuram/Phishing-URL-Detection" target="_blank" rel="noopener"><h4>Phishing URL Detection <i>↗</i></h4><p>XGBoost model with 96.9% test accuracy and a Flask app.</p></a><a class="card mini reveal" href="https://github.com/kistapuram/ML-Based-Fake-News-Detection" target="_blank" rel="noopener"><h4>Fake News Detection <i>↗</i></h4><p>TF-IDF and Naive Bayes classifier with 93.9% test accuracy.</p></a><a class="card mini reveal" href="https://github.com/kistapuram/Sentimental_Analysis" target="_blank" rel="noopener"><h4>Sentiment Analysis <i>↗</i></h4><p>Restaurant review sentiment across eight models.</p></a><a class="card mini reveal" href="https://github.com/kistapuram/LungCancerPrediction2" target="_blank" rel="noopener"><h4>Lung Cancer Prediction <i>↗</i></h4><p>Prediction model built with IBM Watson AutoAI.</p></a></div>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+<div class="kicker">Career</div><h2>Work experience</h2><p class="sub">Where I have been building software.</p>
+<div class="timeline">
+<article class="card job reveal"><div class="when">AUGUST 2026 – PRESENT</div><h3>Python Developer</h3><p>Smart Grow Infotech, Madhapur</p>
+<ul><li>Develop Python web applications and AI/ML projects involving NLP, deep learning and image processing.</li><li>Integrate AI/ML models and contribute to backend logic, database integration and debugging.</li></ul>
+<div class="now"><div><h4>School Management System</h4><p>A school ERP covering finance, HR, learning management, grade book and a parent portal.</p></div><div><h4>HomeHelp</h4><p>A home-services booking platform with customer, worker and admin apps.</p></div></div></article>
+<article class="card job reveal"><div class="when">NOVEMBER 2025 – JULY 2026</div><h3>Python Developer</h3><p>Vertilink Technologies, Khairatabad</p>
+<ul><li>Contributed to end-to-end development of AI/ML applications using Python.</li><li>Built, integrated and deployed machine learning models into working solutions.</li></ul></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="kicker">Toolbox</div><h2>Technical skills</h2><p class="sub">What I work with, from model to deployment.</p>
+<div class="skills"><div class="card skill reveal"><h3>Programming Languages</h3><div class="chips"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span><span>Kotlin</span></div></div><div class="card skill reveal"><h3>AI & Machine Learning</h3><div class="chips"><span>Generative AI (Gemini API)</span><span>RAG</span><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>scikit-learn</span><span>NumPy</span><span>Pandas</span><span>NLTK</span></div></div><div class="card skill reveal"><h3>Backend Development</h3><div class="chips"><span>Flask</span><span>Django</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Microservices</span><span>Socket.IO</span></div></div><div class="card skill reveal"><h3>Frontend & Mobile</h3><div class="chips"><span>React</span><span>HTML</span><span>CSS</span><span>Streamlit</span><span>Jetpack Compose</span><span>Capacitor</span></div></div><div class="card skill reveal"><h3>Databases</h3><div class="chips"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Oracle SQL</span><span>Redis</span><span>Prisma ORM</span></div></div><div class="card skill reveal"><h3>DevOps & Cloud</h3><div class="chips"><span>Docker</span><span>Git</span><span>GitHub</span><span>Render</span><span>Neon</span><span>Microsoft Azure</span><span>IBM Cloud</span></div></div><div class="card skill reveal"><h3>Testing & Tools</h3><div class="chips"><span>Unit Testing</span><span>Playwright</span><span>VS Code</span><span>Jupyter Notebook</span></div></div></div>
+<div class="card edu reveal"><h3>B.E. Computer Science and Engineering (AI &amp; ML)</h3><p>Indur Institute of Engineering and Technology · June 2025 · 72%</p>
+<div class="chips"><span>Machine Learning for Data Science (IBM)</span><span>Getting Started with Data (IBM)</span><span>Power BI Data Visualization (Great Learning)</span><span>Front-End Development</span></div></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap contact">
+<div><div class="kicker">Contact</div><h2>Let's work <span class="grad">together</span></h2>
+<p class="sub">For freelance projects or full-time opportunities, send me a message.</p>
+<div class="reach"><a class="card" href="mailto:vaishnavikistapuram16@gmail.com"><small>Email</small>vaishnavikistapuram16@gmail.com</a><a class="card" href="https://www.linkedin.com/in/vaishnavi-kistapuram" target="_blank" rel="noopener"><small>LinkedIn</small>vaishnavi-kistapuram</a><a class="card" href="https://github.com/kistapuram" target="_blank" rel="noopener"><small>GitHub</small>github.com/kistapuram</a></div></div>
+<form class="card" id="enquiry">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>What do you need?<select name="type"><option>AI chatbot or assistant</option><option>Python web application</option><option>Machine learning solution</option><option>API or database work</option><option>Full-time opportunity</option><option>Something else</option></select></label>
+<label>About your project<textarea name="message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p class="note" style="margin:0">This opens your email app with the message ready to send.</p>
+</form>
+</div></section>
+
+<button id="up" type="button" aria-label="Back to top">↑</button>
+<footer>© 2026 Vaishnavi Kistapuram · Python Developer · Hyderabad</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js"></script>
+<script>
+(function () {
+  var root = document.documentElement;
+  try { if (localStorage.getItem("theme") === "light") root.classList.add("light"); } catch (e) {}
+  document.getElementById("theme").onclick = function () {
+    var light = root.classList.toggle("light");
+    try { localStorage.setItem("theme", light ? "light" : "dark"); } catch (e) {}
+  };
+
+  // Every effect is optional: if a library fails to load, the page still shows everything.
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var hasGsap = !calm && window.gsap && window.ScrollTrigger;
+  if (hasGsap) gsap.registerPlugin(ScrollTrigger);
+
+  var lenis = null;
+
+  // card glow that follows the pointer
+  document.querySelectorAll(".card").forEach(function (c) {
+    c.addEventListener("pointermove", function (e) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty("--mx", (e.clientX - r.left) + "px");
+      c.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+  });
+
+  // scroll progress, back-to-top button, current section in the menu
+  var bar = document.getElementById("progress"), up = document.getElementById("up");
+  var links = document.querySelectorAll(".menu a:not(.btn)");
+  function onScroll() {
+    var max = root.scrollHeight - innerHeight;
+    bar.style.transform = "scaleX(" + (max > 0 ? scrollY / max : 0) + ")";
+    up.classList.toggle("show", scrollY > 700);
+    links.forEach(function (a) {
+      var box = document.querySelector(a.getAttribute("href")).getBoundingClientRect();
+      a.classList.toggle("on", box.top <= innerHeight * 0.4 && box.bottom > innerHeight * 0.4);
+    });
+  }
+  addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  up.onclick = function () {
+    if (lenis) lenis.scrollTo(0); else scrollTo({ top: 0 });
+  };
+
+  // Lenis: smooth scrolling, driven by GSAP's clock so the two stay in step
+  if (!calm && window.Lenis) {
+    lenis = new Lenis({ lerp: 0.09 });
+    if (hasGsap) {
+      lenis.on("scroll", ScrollTrigger.update);
+      gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    } else {
+      requestAnimationFrame(function raf(t) { lenis.raf(t); requestAnimationFrame(raf); });
+    }
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        var target = document.querySelector(a.getAttribute("href"));
+        if (target) { e.preventDefault(); lenis.scrollTo(target, { offset: -70 }); }
+      });
+    });
+  }
+
+  // GSAP: intro sequence, scroll reveals, parallax
+  if (hasGsap) {
+    gsap.timeline({ defaults: { ease: "power3.out", duration: 0.8 } })
+      .from(".hero-text > *", { y: 34, autoAlpha: 0, stagger: 0.09 })
+      .from(".frame", { scale: 0.75, autoAlpha: 0, duration: 1 }, 0.15)
+      .from(".ci", { scale: 0, autoAlpha: 0, stagger: 0.12, duration: 0.6, ease: "back.out(2)" }, 0.7);
+    gsap.from(".stats > div", { y: 40, autoAlpha: 0, stagger: 0.1, duration: 0.7, scrollTrigger: { trigger: ".stats", start: "top 95%" } });
+    gsap.utils.toArray("section h2, section .kicker").forEach(function (h) {
+      gsap.from(h, { x: -40, autoAlpha: 0, duration: 0.7, scrollTrigger: { trigger: h, start: "top 90%" } });
+    });
+    gsap.set(".reveal", { autoAlpha: 0, y: 46 });
+    ScrollTrigger.batch(".reveal", {
+      start: "top 92%", once: true,
+      onEnter: function (items) { gsap.to(items, { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.7, ease: "power3.out", overwrite: true, clearProps: "transform" }); }
+    });
+    gsap.to(".portrait", { y: 70, ease: "none", scrollTrigger: { trigger: "header", start: "top top", end: "bottom top", scrub: true } });
+  }
+
+  if (hasGsap) {
+    document.querySelectorAll("[data-count]").forEach(function (el) {
+      var v = { n: 0 };
+      gsap.to(v, { n: +el.dataset.count, duration: 1.6, ease: "power2.out", scrollTrigger: { trigger: el, start: "top 95%", once: true },
+        onUpdate: function () { el.textContent = Math.round(v.n); } });
+    });
+  }
+
+  // Motion (from the makers of Framer Motion): springy buttons and icons
+  if (!calm && window.Motion) {
+    var spring = { type: "spring", stiffness: 380, damping: 15 };
+    document.querySelectorAll(".btn, .ci span").forEach(function (el) {
+      var grow = el.classList.contains("btn") ? 1.06 : 1.18;
+      el.addEventListener("pointerenter", function () { Motion.animate(el, { scale: grow }, spring); });
+      el.addEventListener("pointerleave", function () { Motion.animate(el, { scale: 1 }, spring); });
+      el.addEventListener("pointerdown", function () { Motion.animate(el, { scale: 0.93 }, spring); });
+      el.addEventListener("pointerup", function () { Motion.animate(el, { scale: grow }, spring); });
+    });
+  }
+
+  var roles = ["Python Developer with AI", "Generative AI Builder", "Full-Stack Web Developer", "Freelancer for Hire"];
+  var el = document.getElementById("role"), r = 0, n = roles[0].length, deleting = true;
+  function type() {
+    var word = roles[r];
+    n += deleting ? -1 : 1;
+    el.textContent = word.slice(0, n) || " ";
+    var wait = deleting ? 35 : 70;
+    if (!deleting && n === word.length) { deleting = true; wait = 1800; }
+    else if (deleting && n === 0) { deleting = false; r = (r + 1) % roles.length; wait = 300; }
+    setTimeout(type, wait);
+  }
+  if (!calm) setTimeout(type, 2200);
+
+  var buttons = document.querySelectorAll(".filters button");
+  buttons.forEach(function (b) {
+    b.onclick = function () {
+      var f = b.dataset.f;
+      buttons.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+      var shown = [];
+      document.querySelectorAll(".project").forEach(function (p) {
+        p.hidden = f !== "all" && p.dataset.cat.split(" ").indexOf(f) < 0;
+        if (!p.hidden) shown.push(p);
+      });
+      if (hasGsap) {
+        gsap.fromTo(shown, { autoAlpha: 0, y: 0, scale: 0.92 }, { autoAlpha: 1, scale: 1, stagger: 0.06, duration: 0.45, overwrite: true, clearProps: "transform" });
+        ScrollTrigger.refresh();
+      }
+    };
+  });
+
+  document.getElementById("enquiry").onsubmit = function (e) {
+    e.preventDefault();
+    var d = new FormData(e.target);
+    var subject = d.get("type") + " - enquiry from " + d.get("name");
+    var body = d.get("message") + String.fromCharCode(10, 10) + "From: " + d.get("name");
+    location.href = "mailto:vaishnavikistapuram16@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  };
+})();
+</script>
+</body></html>
